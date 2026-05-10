@@ -1,0 +1,6 @@
+{
+  "name": "InstaReel Status Tracker",
+  "description": "Bulk check Instagram Reel status (Active, Deleted, Restricted) and view counts using Apify.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
